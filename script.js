@@ -19,6 +19,42 @@ const photos = [
       src: "assets/img-7.jpeg",
       alt: "Fifth photo"
    },
+   {
+      src: "assets/img-8.jpeg",
+      alt: "Sixth photo"
+   },
+   {
+      src: "assets/img-9.jpeg",
+      alt: "Seventh photo"
+   },
+   {
+      src: "assets/img-10.jpeg",
+      alt: "Eighth photo"
+   },
+   {
+      src: "assets/img-11.jpeg",
+      alt: "Ninth photo"
+   },
+   {
+      src: "assets/img-12.jpeg",
+      alt: "Tenth photo"
+   },
+   {
+      src: "assets/img-13.jpeg",
+      alt: "Eleventh photo"
+   },
+   {
+      src: "assets/img-14.jpeg",
+      alt: "Twelfth photo"
+   },
+   {
+      src: "assets/img-15.jpeg",
+      alt: "Thirteenth photo"
+   },
+   {
+      src: "assets/img-16.jpeg",
+      alt: "Fourteenth photo"
+   },
 ];
 
 let currentPhoto = 0;
