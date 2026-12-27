@@ -1,61 +1,13 @@
-const photos = [
-   {
-      src: "assets/img-1.jpeg",
-      alt: "First photo"
-   },
-   {
-      src: "assets/img-2.jpeg",
-      alt: "Second photo"
-   },
-   {
-      src: "assets/img-5.jpeg",
-      alt: "Third photo"
-   },
-   {
-      src: "assets/img-6.jpeg",
-      alt: "Fourth photo"
-   },
-   {
-      src: "assets/img-7.jpeg",
-      alt: "Fifth photo"
-   },
-   {
-      src: "assets/img-8.jpeg",
-      alt: "Sixth photo"
-   },
-   {
-      src: "assets/img-9.jpeg",
-      alt: "Seventh photo"
-   },
-   {
-      src: "assets/img-10.jpeg",
-      alt: "Eighth photo"
-   },
-   {
-      src: "assets/img-11.jpeg",
-      alt: "Ninth photo"
-   },
-   {
-      src: "assets/img-12.jpeg",
-      alt: "Tenth photo"
-   },
-   {
-      src: "assets/img-13.jpeg",
-      alt: "Eleventh photo"
-   },
-   {
-      src: "assets/img-14.jpeg",
-      alt: "Twelfth photo"
-   },
-   {
-      src: "assets/img-15.jpeg",
-      alt: "Thirteenth photo"
-   },
-   {
-      src: "assets/img-16.jpeg",
-      alt: "Fourteenth photo"
-   },
-];
+const photos = [];
+
+for (let i = 1; i <= 21; i++) {
+   if (i === 3 || i === 4) continue;
+
+   photos.push({
+      src: `assets/img-${i}.jpeg`,
+      alt: `Photo ${photos.length + 1}`
+   });
+}
 
 let currentPhoto = 0;
 
